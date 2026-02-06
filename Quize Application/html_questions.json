@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Which Tag Is Not A Semantic Element In HTML5",
+    "answer_1": "<header>",
+    "answer_2": "<footer>",
+    "answer_3": "<div>",
+    "answer_4": "<article>",
+    "right_answer": "<div>"
+  },
+  {
+    "title": "Which Element Is Used To Define Navigation Links",
+    "answer_1": "<nav>",
+    "answer_2": "<menu>",
+    "answer_3": "<aside>",
+    "answer_4": "<section>",
+    "right_answer": "<nav>"
+  },
+  {
+    "title": "Which Tag Represents Self-Contained Content",
+    "answer_1": "<article>",
+    "answer_2": "<section>",
+    "answer_3": "<main>",
+    "answer_4": "<footer>",
+    "right_answer": "<article>"
+  },
+  {
+    "title": "Which Tag Is Used For Side Content Related To The Main Content",
+    "answer_1": "<aside>",
+    "answer_2": "<nav>",
+    "answer_3": "<header>",
+    "answer_4": "<figure>",
+    "right_answer": "<aside>"
+  },
+  {
+    "title": "Which Element Defines The Main Content Of The Page",
+    "answer_1": "<main>",
+    "answer_2": "<body>",
+    "answer_3": "<section>",
+    "answer_4": "<article>",
+    "right_answer": "<main>"
+  },
+  {
+    "title": "Which Tag Is Used To Group Thematic Content",
+    "answer_1": "<section>",
+    "answer_2": "<div>",
+    "answer_3": "<span>",
+    "answer_4": "<aside>",
+    "right_answer": "<section>"
+  },
+  {
+    "title": "Which Element Is Used To Define A Caption For A Figure",
+    "answer_1": "<caption>",
+    "answer_2": "<figcaption>",
+    "answer_3": "<figure>",
+    "answer_4": "<footer>",
+    "right_answer": "<figcaption>"
+  },
+  {
+    "title": "Which Tag Is Inline And Non-Semantic",
+    "answer_1": "<span>",
+    "answer_2": "<em>",
+    "answer_3": "<strong>",
+    "answer_4": "<label>",
+    "right_answer": "<span>"
+  }
+]

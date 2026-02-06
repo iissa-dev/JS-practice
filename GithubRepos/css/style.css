@@ -1,0 +1,72 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.github-repo-container {
+  width: 800px;
+  margin: auto;
+  background-color: #f6f6f6;
+  border-radius: 5px;
+}
+
+.github-repo-container .get-repose {
+  display: flex;
+  padding: 20px;
+  background-color: #eee;
+}
+.get-repose input:first-child {
+  width: 100%;
+  font-size: 20px;
+  padding: 10px 20px;
+  margin-right: 10px;
+  border: none;
+}
+.get-repose input:first-child:focus {
+  outline-color: #f54336;
+}
+.get-repose input:last-child {
+  border: none;
+  background-color: #f54336;
+  color: #fff;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.github-repo-container .show-data {
+  padding: 20px;
+  background-color: #e0e0e0;
+  user-select: none;
+}
+
+.github-repo-container .repo-box {
+  padding: 15px;
+  background-color: #fff;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  border-radius: 6px;
+}
+.github-repo-container .repo-box:not(:last-child) {
+  margin-bottom: 5px;
+}
+.github-repo-container .repo-box a,
+.github-repo-container .repo-box span {
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.github-repo-container .repo-box a {
+  background-color: #e91e63;
+  text-decoration: none;
+}
+.github-repo-container .repo-box span {
+  background-color: #009688;
+  margin-left: auto;
+  margin-right: 5px;
+}

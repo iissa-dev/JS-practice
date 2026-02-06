@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.todo-container {
+  width: 600px;
+  background-color: #f6f6f6;
+  margin: 30px auto 0;
+  border-radius: 6px;
+}
+
+.todo-container .add-task {
+  background-color: #009680;
+  padding: 15px;
+  position: relative;
+}
+
+.todo-container .add-task input {
+  width: calc(100% - 15px);
+  border: none;
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 20px;
+  background-color: #ffffff3b;
+  color: #fff;
+}
+.todo-container .add-task input:focus {
+  outline: none;
+}
+.todo-container .add-task .plus {
+  width: 43px;
+  height: 43px;
+  line-height: 43px;
+  background-color: #fff;
+  position: absolute;
+  border-radius: 50%;
+  text-align: center;
+  font-size: 40px;
+  color: #333;
+  right: 21.5px;
+  cursor: pointer;
+  transition: transform 0.3s;
+  user-select: none;
+}
+
+.todo-container .add-task .plus:hover {
+  transform: rotate(90deg);
+}
+.todo-container .tasks-content {
+  padding: 15px;
+}
+.todo-container .tasks-content .no-task-message {
+  color: #777;
+  font-size: 15px;
+}
+
+.todo-container .tasks-content > span {
+  display: block;
+  padding: 10px;
+  background-color: #fff;
+}
+.todo-container .tasks-content > span:not(:last-child) {
+  margin-bottom: 10px;
+}
+
+.todo-container .tasks-content .delete {
+  float: right;
+  background-color: #e91e63;
+  color: #fff;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.task-stats {
+  display: flex;
+  width: 600px;
+  margin: 10px auto;
+  font-size: 12px;
+  padding: 10px;
+}
+
+.task-stats .tasks-count {
+  flex: 1;
+}
+.task-stats .tasks-completed {
+  flex: 1;
+  text-align: right;
+}
+.task-stats .tasks-count span,
+.task-stats .tasks-completed span {
+  color: #fff;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-weight: bold;
+}
+
+.task-stats .tasks-completed span {
+  background-color: #009680;
+}
+.task-stats .tasks-count span {
+  background-color: #e91e63;
+}
+
+.tasks-content .is-completed {
+  text-decoration: line-through;
+  color: #777;
+}

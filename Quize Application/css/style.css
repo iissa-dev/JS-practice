@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.quize-container {
+  margin: 10px auto;
+  width: 800px;
+  padding: 20px;
+  background-color: #f8f8f8;
+}
+
+.quize-container .quize-info {
+  display: flex;
+}
+
+.quize-container .quize-info .category {
+  flex: 1;
+}
+.quize-container .quize-info .count {
+  flex: 1;
+  text-align: right;
+}
+
+.quize-container .quize-area {
+  margin-top: 10px;
+}
+
+.quize-container .quize-area h2 {
+  margin: 0;
+}
+
+.quize-container .quize-area,
+.quize-container .quize-info,
+.quize-container .answers-area {
+  background-color: #fff;
+  padding: 20px;
+}
+
+.quize-container .answers-area .answer {
+  background-color: #eee;
+  padding: 15px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+.quize-container .answers-area .answer:hover {
+  background-color: #ddd;
+}
+.quize-container .answers-area .answer:not(:last-child) {
+  margin-bottom: 15px;
+}
+
+.quize-container .answers-area .answer label {
+  color: #777;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.quize-container .answers-area .answer input:checked + label {
+  color: #0274ff;
+}
+
+.quize-container .submit-button {
+  width: 100%;
+  padding: 20px;
+  border: none;
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  background-color: #0274ff;
+  border-radius: 6px;
+  margin: 15px 0;
+  cursor: pointer;
+}
+
+.quize-container .submit-button.disabled {
+  color: black;
+  background-color: #777;
+  cursor: no-drop;
+}
+
+.quize-container .bullets {
+  background-color: #fff;
+  padding: 20px;
+  display: flex;
+}
+.quize-container .bullets .spans {
+  display: flex;
+  flex: 1;
+}
+.quize-container .bullets .spans span {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #ddd;
+  margin-right: 5px;
+  cursor: pointer;
+}
+.quize-container .bullets .spans span.on {
+  background-color: #0274ff;
+}
+.quize-container .countdown {
+  text-align: right;
+}
+
+.quize-container .result > span {
+  font-weight: bold;
+}
+.quize-container .result .perfect {
+  color: #0274ff;
+}
+.quize-container .result .good {
+  color: #009688;
+}
+.quize-container .result .bad {
+  color: #dc0a0a;
+}
